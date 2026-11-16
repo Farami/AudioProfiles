@@ -6,7 +6,7 @@ Save WoW volume levels and switch between named audio profiles. Optionally auto-
 
 ## Installation
 
-1. Download the latest release zip from [CurseForge](https://www.curseforge.com/wow/addons/audio-profiles) (or extract a local build from `dist/`).
+1. Download the latest release zip from [CurseForge](https://www.curseforge.com/wow/addons/audioprofiles) (or extract a local build from `dist/`).
 2. Install into your WoW `Interface/AddOns` folder so the path is `Interface/AddOns/AudioProfiles/`.
 3. Enable **Audio Profiles** on the character select AddOns screen.
 4. Type `/ap` in game to open the configuration window.
